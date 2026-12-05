@@ -3,6 +3,8 @@
 Real-time display, plotting and logging for **VICTOR USB multimeters** (Victor 70C, 86C,
 86D and other models using the USB-HID cable with USB ID `1244:d237`).
 
+**Latest release: [1.0.2](https://github.com/ohlincha/victor-dmm/releases/latest)** (25 November 2026): installers for Windows, macOS and Linux.
+
 - Live reading, auto-scaling plot, min/max/mean statistics.
 - Logs to CSV: every reading (~2–3 per second) or at a fixed interval. Each line is
   written to disk immediately.
