@@ -112,3 +112,5 @@ reversed, and the bytes reordered. Decoding follows [libsigrok](https://sigrok.o
 ## License
 
 MIT
+
+Not affiliated with or endorsed by any instrument manufacturer; product names are used only to state compatibility.
